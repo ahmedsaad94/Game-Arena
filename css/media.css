@@ -1,0 +1,388 @@
+/* sm */
+@media (max-width: 576px) {}
+
+/* md */
+@media (min-width: 768px) {
+    .mb-md-32 {
+        margin-bottom: 32px !important;
+    }
+
+    .mb-md-64 {
+        margin-bottom: 64px !important;
+    }
+
+    .p-md-32 {
+        padding: 32px !important;
+    }
+
+    .container {
+        padding: 0px 24px !important;
+    }
+
+    .section-spacing {
+        padding: 96px 0px !important;
+    }
+
+    .hero  {
+        background-attachment: fixed !important;
+        padding-top: 120px !important;
+    }
+
+.hero-content {
+    max-width: 576px;
+    max-height: 374px;
+}
+.gradient-border-wrapper {
+    max-width: 576px;
+    max-height: 374px;
+}
+.our-game {
+    padding-block: 96px !important;
+}
+    .our-game .title-head {
+        margin-bottom: 64px !important;
+    }
+.our-game .title-head p {
+    font-size: 16px !important;
+    line-height: 24px !important;
+}
+.our-game .title-head h2 {
+    font-size: 48px !important;
+    line-height: 48px !important;
+}
+.our-game .row .sec-box {
+    display: block !important;
+}
+.btn-w {
+    max-width: 213px;
+    font-size: 18px !important;
+    line-height: 28px !important;
+}
+.our-game .btns-control {
+    margin-top: 48px;
+}
+.our-game .control-box {
+    transform: translateX(-20%);
+}
+.our-game .control-box .icon-control {
+    padding-inline: 13.5px;
+    padding-block: 14px;
+}
+.our-game .container .card span {
+    font-size: 12px !important;
+    line-height: 16px !important;
+}
+.our-game .container .card h3 {
+    font-size: 18px !important;
+    line-height: 28px !important;
+}
+
+
+
+
+
+.what-we-do .title-head {
+    margin-bottom: 64px;
+}
+.what-we-do .container .title-head p {
+    font-size: 16px;
+    line-height: 24px;
+}
+    .what-we-do .container .title-head h2 {
+    font-size: 36px;
+    line-height: 40px;
+}
+
+.what-we-do .container .title-head p:last-child {
+    font-size: 36px;
+    line-height: 40px;
+}
+
+.what-we-do .icon-box {
+    
+    padding-block: 20px;
+    padding-inline: 17px;
+    font-size: 24px;
+    
+}
+.what-we-do .inner h3 {
+    font-size: 20px;
+    line-height: 25px;
+}
+
+
+
+    .sponsors .sponsor-logo img {
+        width: 90px;
+        height: 90px;
+    }
+
+
+
+
+    .our-team .card-team {
+        
+        height: 320px;
+    }
+    
+    
+    .our-team .card-team .card-info h3 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .our-team .card-team .card-info p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .our-team .card-team .card-info p:last-child {
+        font-size: 11px;
+        line-height: 14px;
+    }
+
+    .our-team .rotate-box {
+        font-size: 18px;
+        line-height: 28px;
+        
+
+    }
+
+
+
+
+
+
+    .contact-us .container .title-head p:last-child {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .contact-us .container .contact-info h3 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .contact-us .container .contact-info p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .contact-us .contact-icon {
+        max-width: 56px;
+        max-height: 56px;
+        padding: 31px;
+    }
+
+    .contact-us .container .contact-community h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .contact-us .container .contact-community p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .contact-us .contact-icon-social {
+        max-width: 48px;
+        max-height: 48px;
+        padding: 23px;
+    }
+
+    .contact-us .container .contact-form h3 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .contact-us .form-lab {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .contact-us .form-control,
+    .form-control:focus {
+        font-size: 16px;
+        line-height: 24px;
+        padding: 12px 16px;
+    }
+
+    .contact-us .form-select,
+    .form-select:focus {
+        font-size: 16px;
+        padding: 12px 16px;
+    }
+
+    .contact-us .form-check-label {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .contact-us .container .contact-form form .btn {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .contact-us .contact-form-time {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .contact-us .contact-form-label {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+
+
+    .footer {
+        padding-block: 45px !important;
+    }
+
+    .footer ul li {
+        margin-bottom: 11.25px !important;
+    }
+
+    .footer .border-top {
+        padding-top: 32px !important;
+    }
+}
+
+/* lg */
+@media (min-width: 992px) {
+
+    .navbar-logo {
+
+        font-size: 20px !important;
+        line-height: 28px !important;
+    }
+
+    /* start Hero style */
+    .hero .row h1 {
+        font-size: 60px;
+        line-height: 75px;
+
+    }
+
+    .hero .row p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .hero-content {
+        width: 576px;
+        height: 392px !important;
+    }
+
+    .gradient-border-wrapper {
+        width: 576px;
+        height: 392px !important;
+
+    }
+
+    .card-hero {
+        width: 568px;
+        height: 384px !important;
+
+    }
+
+
+    .hero .hero-content button {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .badge-hero {
+        transform: translateX(-20%) translateY(25%);
+    }
+
+    .badge-hero p:first-child {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .badge-hero p:last-child {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .our-game {
+        padding-block: 96px !important;
+    }
+
+    .title-head p:first-child {
+        gap: 16px !important;
+        letter-spacing: 3.2px !important;
+        font-size: 16px !important;
+        line-height: 24px !important;
+    }
+
+    .title-head p:before {
+
+        width: 60px !important;
+
+    }
+
+    .title-head p::after {
+
+        width: 60px !important;
+
+    }
+
+
+    .title-head h2 {
+        font-size: 48px !important;
+        line-height: 48px !important;
+    }
+
+.our-game .row .third-box {
+    display: block !important;
+}
+
+
+    
+    .what-we-do .container .title-head h2 {
+    font-size: 48px;
+    line-height: 48px;
+}
+
+.what-we-do .container .title-head p:last-child {
+    font-size: 48px;
+    line-height: 48px;
+}
+
+
+
+    .sponsors .sponsor-logo img {
+        width: 96px;
+        height: 96px;
+    }
+
+
+
+    .our-team .card-team {
+        object-fit: fill;
+        aspect-ratio: 1/0;
+        height: 320px;
+    }
+
+
+ .our-team .rotate-box {
+        font-size: 18px;
+        line-height: 28px;
+    align-items: center;
+    width: 75px;
+
+    }
+
+    .footer {
+        padding-block: 64px !important;
+    }
+
+    .footer ul li {
+        margin-bottom: 12px !important;
+    }
+
+}
+
+/* end Hero style */
